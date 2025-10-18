@@ -1,0 +1,56 @@
+[gd_scene load_steps=5 format=3 uid="uid://b9c8d7e6f5g4h3i"]
+
+[ext_resource type="Script" path="res://scripts/BattleHero.gd" id="1_c2d3e"]
+[ext_resource type="Texture2D" uid="uid://a1b2c3d4e5f6g7h" path="res://assets/images/heroes/baqi_battle.png" id="2_d3e4f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(64, 64)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1"]
+bg_color = Color(0, 0, 0, 0.7)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.8)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 4.0
+content_margin_top = 2.0
+content_margin_right = 4.0
+content_margin_bottom = 2.0
+
+[node name="Hero_Baqi" type="KinematicBody2D"]
+script = ExtResource("1_c2d3e")
+z_index = 10
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_d3e4f")
+centered = false
+offset = Vector2(0, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="HealthLabel" type="Label" parent="."]
+position = Vector2(0, -40)
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "800/800"
+label_settings = LabelSettings.new()
+label_settings.font_size = 12
+label_settings.font_color = Color(1, 1, 1, 1)
+label_settings.outline_size = 2
+label_settings.outline_color = Color(0, 0, 0, 0.8)
+
+[node name="HealthBackground" type="Panel" parent="HealthLabel"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -25.0
+offset_top = -8.0
+offset_right = 25.0
+offset_bottom = 8.0
+custom_minimum_size = Vector2(50, 16)
+self_modulate = Color(0, 0, 0, 0.5)

@@ -1,0 +1,106 @@
+[gd_scene load_steps=2 format=3 uid="uid://bq5b6cab1g5m6"]
+
+[ext_resource type="Script" path="res://scripts/MainUI.gd" id="1_5h8f9"]
+
+[node name="UI_Root" type="CanvasLayer"]
+script = ExtResource("1_5h8f9")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="TopInfo" type="PanelContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 192)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TopInfo"]
+layout_mode = 2
+
+[node name="CoinInfo" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CoinIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer/CoinInfo"]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 3
+
+[node name="CoinLabel" type="Label" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer/CoinInfo"]
+layout_mode = 2
+text = "1000"
+
+[node name="Spacer1" type="Control" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="LevelInfo" type="Label" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer"]
+layout_mode = 2
+text = "等级 3"
+
+[node name="Spacer2" type="Control" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="RoundInfo" type="Label" parent="MarginContainer/VBoxContainer/TopInfo/HBoxContainer"]
+layout_mode = 2
+text = "回合 5"
+
+[node name="BattleArea" type="PanelContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 1152)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BattleViewport" type="SubViewportContainer" parent="MarginContainer/VBoxContainer/BattleArea"]
+layout_mode = 2
+
+[node name="BattleScene" type="Node2D" parent="MarginContainer/VBoxContainer/BattleArea/BattleViewport"]
+
+[node name="BottomActions" type="PanelContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 576)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/BottomActions"]
+layout_mode = 2
+
+[node name="ShopArea" type="GridContainer" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2"]
+layout_mode = 2
+columns = 2
+
+[node name="HeroCard1" type="Sprite2D" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ShopArea"]
+
+[node name="HeroCard2" type="Sprite2D" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ShopArea"]
+
+[node name="HeroCard3" type="Sprite2D" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ShopArea"]
+
+[node name="HeroCard4" type="Sprite2D" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ShopArea"]
+
+[node name="HeroCard5" type="Sprite2D" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ShopArea"]
+
+[node name="HeroCard6" type="Sprite2D" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ShopArea"]
+
+[node name="Spacer3" type="Control" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ButtonArea" type="VBoxContainer" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2"]
+layout_mode = 2
+
+[node name="FormationButton" type="Button" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ButtonArea"]
+layout_mode = 2
+text = "阵容"
+
+[node name="EquipmentButton" type="Button" parent="MarginContainer/VBoxContainer/BottomActions/HBoxContainer2/ButtonArea"]
+layout_mode = 2
+text = "装备"

@@ -1,0 +1,48 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8v7b6n5m4l3k"]
+
+[ext_resource type="Script" path="res://scripts/HeroCard.gd" id="1_a2b3c"]
+[ext_resource type="Texture2D" uid="uid://d9e8f7g6h5i4j" path="res://assets/images/heroes/avatar_baqi.png" id="2_b3c4d"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1"]
+bg_color = Color(0.15, 0.15, 0.2, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8, 0.6, 0.2, 1.0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="HeroCard" type="PanelContainer"]
+layout_mode = 1
+custom_minimum_size = Vector2(120, 150)
+script = ExtResource("1_a2b3c")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = -5.0
+
+[node name="HeroAvatar" type="Sprite2D" parent="VBoxContainer"]
+layout_mode = 1
+texture = ExtResource("2_b3c4d")
+centered = false
+offset = Vector2(0, 0)
+
+[node name="HeroInfo" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 1
+
+[node name="HeroName" type="Label" parent="VBoxContainer/HeroInfo"]
+layout_mode = 1
+horizontal_alignment = 1
+text = "白起"
+
+[node name="HeroCost" type="Label" parent="VBoxContainer/HeroInfo"]
+layout_mode = 1
+horizontal_alignment = 1
+text = "3 费"

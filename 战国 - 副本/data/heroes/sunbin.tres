@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[resource]
+resource_name = "HeroData"
+id = 2
+name = "孙膑"
+cost = 2
+health = 500
+attack = 80
+synergies = PackedStringArray("齐国", "谋士", "兵法")
+skill = {
+"name": "围魏救赵",
+"damage": 100,
+"cooldown": 2,
+"description": "对单个目标造成伤害并使其眩晕一回合，同时为友方单位提供护盾"
+}

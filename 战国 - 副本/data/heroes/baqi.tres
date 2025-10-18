@@ -1,0 +1,16 @@
+[gd_resource type="Resource" format=3]
+
+[resource]
+resource_name = "HeroData"
+id = 1
+name = "白起"
+cost = 3
+health = 800
+attack = 120
+synergies = PackedStringArray("秦国", "骑兵", "将军")
+skill = {
+"name": "血战到底",
+"damage": 180,
+"cooldown": 3,
+"description": "对敌方全体造成大量伤害，自身获得吸血效果，持续2回合"
+}
